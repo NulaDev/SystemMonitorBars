@@ -1,0 +1,21 @@
+{
+    "KPlugin": {
+        "Id": "org.user.systemmonitorbars",
+        "Name": "System Monitor Bars",
+        "Description": "RAM, CPU, GPU, network and disks in one modern card widget (desktop, panel and system tray)",
+        "Icon": "utilities-system-monitor",
+        "Authors": [
+            {
+                "Name": "NulaDev"
+            }
+        ],
+        "Category": "System Information",
+        "License": "GPL-2.0-or-later",
+        "Version": "1.63",
+        "Website": "https://github.com/NulaDev/SystemMonitorBars"
+    },
+    "KPackageStructure": "Plasma/Applet",
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationArea": "true",
+    "X-Plasma-NotificationAreaCategory": "Hardware"
+}
