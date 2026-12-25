@@ -2,6 +2,8 @@
 
 A KDE Plasma 6 widget that shows memory, CPU, GPU, network and disks as cards, on the desktop, in the panel or in the system tray.
 
+<img src="screenshots/SystemMonitorBars.png" alt="SystemMonitorBars screenshot" width="360">
+
 ## Features
 
 - Cards with animated gauges in several styles, plus a network graph
